@@ -95,11 +95,11 @@
 
 ### [✨ Recently Added](RECENT.md)
 
+- **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`Render Engine`](#-render-engine) — Blender add-on that renders EEVEE animations… _(Nov 28)_
 - **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Streams OGC 3D Tiles into… _(Nov 27)_
 - **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Imports and exports SketchUp .skp… _(Nov 26)_
 - **[AnyMachine](https://github.com/apekshik/anymachine)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-driven Blender pipeline that builds… _(Nov 22)_
-- **[anymove](https://github.com/patch-gg/anymove)** [`Generative 3D & ComfyUI`](#-generative-3d--comfyui) — AI motion capture pipeline for any rigged creature… _(Nov 19)_
 
 <!-- RECENT:END -->
 
@@ -423,6 +423,7 @@
     - [Rigmodels](https://rigmodels.com/) : Free rigged, animated and low poly models
     - [NASA-3D-Resources](https://science.nasa.gov/3d-resources/) : Growing collection of free 3D models, spacecraft, terrain scans, and textures from NASA. [![][repo]](https://github.com/nasa/NASA-3D-Resources)
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets) : Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
+    - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
 - Marketplaces & Mixed-License Hubs:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
     - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models) : Free downloadable models from Sketchfab.
