@@ -96,10 +96,10 @@
 ### [✨ Recently Added](RECENT.md)
 
 - **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
+- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D Models`](#-3d-models) — Free GLB models and Blender sources where supplied, with… _(Nov 30)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`Render Engine`](#-render-engine) — Blender add-on that renders EEVEE animations… _(Nov 28)_
 - **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Streams OGC 3D Tiles into… _(Nov 27)_
 - **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Imports and exports SketchUp .skp… _(Nov 26)_
-- **[AnyMachine](https://github.com/apekshik/anymachine)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-driven Blender pipeline that builds… _(Nov 22)_
 
 <!-- RECENT:END -->
 
@@ -430,6 +430,7 @@
     - [CGTrader](https://www.cgtrader.com/free-3d-models) : Free 3D models from CGTrader.
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free) : Free models from Turbosquid.
     - [Free3D](https://free3d.com/) : Community platform to browse and download free 3D assets in `.blend`, `.obj`, and `.fbx` formats. [![][cc]](https://free3d.com/terms-conditions)
+    - [JadeRealms](https://3dmodelhub.io/models/) : Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)
     - [3D Warehouse](https://3dwarehouse.sketchup.com/search/) : Download sketchup models.
     - [RenderHub/free](https://www.renderhub.com/free-3d-models) : Daz Content, 3D models, textures and materials.
     - [FlyingArchitecture](https://flyingarchitecture.com/) : Is both an architectural visualizations studio as well as an online store dedicated to 3D models, scenes, materials and tutorials.
