@@ -95,11 +95,11 @@
 
 ### [✨ Recently Added](RECENT.md)
 
+- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`Various Tools`](#-various-tools) — Collection of 454 procedural graphics studies in GLSL ES… _(Dec 1)_
 - **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
 - **[JadeRealms](https://3dmodelhub.io/models/)** [`3D Models`](#-3d-models) — Free GLB models and Blender sources where supplied, with… _(Nov 30)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`Render Engine`](#-render-engine) — Blender add-on that renders EEVEE animations… _(Nov 28)_
-- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Streams OGC 3D Tiles into… _(Nov 27)_
-- **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Imports and exports SketchUp .skp… _(Nov 26)_
+- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Streams OGC 3D Tiles into Blender… _(Nov 27)_
 
 <!-- RECENT:END -->
 
@@ -650,6 +650,7 @@
 - Shaders, Particles & 3D Viewers:
     - [SHADERed](https://github.com/dfranx/SHADERed) : Lightweight tool for creating and testing HLSL and GLSL shaders.
     - [CineShader](https://cineshader.com/editor) : CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
+    - [GLSL Studies](https://github.com/gokayfem/glsl-studies) : Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. ![][mit]
     - [Light Tracer Render](https://lighttracer.org/) : Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
     - [Effekseer](https://effekseer.github.io/en/) : Open source particle effect creating tool.
     - [Particle Illusion](https://borisfx.com/products/particle-illusion/) : Free GPU-accelerated 2D particle generator.
