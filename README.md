@@ -95,11 +95,11 @@
 
 ### [✨ Recently Added](RECENT.md)
 
+- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D Models`](#-3d-models) — Download furniture and decor models with real-world… _(Dec 3)_
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`Various Tools`](#-various-tools) — Collection of 454 procedural graphics studies in GLSL ES… _(Dec 1)_
 - **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
 - **[JadeRealms](https://3dmodelhub.io/models/)** [`3D Models`](#-3d-models) — Free GLB models and Blender sources where supplied, with… _(Nov 30)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`Render Engine`](#-render-engine) — Blender add-on that renders EEVEE animations… _(Nov 28)_
-- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`Pipeline, I/O & 3D Scanning`](#-pipeline-io--3d-scanning) — Streams OGC 3D Tiles into Blender… _(Nov 27)_
 
 <!-- RECENT:END -->
 
@@ -426,6 +426,7 @@
     - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
 - Marketplaces & Mixed-License Hubs:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
+    - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]
     - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models) : Free downloadable models from Sketchfab.
     - [CGTrader](https://www.cgtrader.com/free-3d-models) : Free 3D models from CGTrader.
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free) : Free models from Turbosquid.
