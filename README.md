@@ -95,11 +95,11 @@
 
 ### [✨ Recently Added](RECENT.md)
 
+- **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
 - **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
 - **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Models`](#-3d-models) — Library of 8,500+ free CC0 3D models in GLB format… _(Dec 8)_
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D Models`](#-3d-models) — Download furniture and decor models with real-world… _(Dec 3)_
-- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`Various Tools`](#-various-tools) — Collection of 454 procedural graphics studies in GLSL ES… _(Dec 1)_
-- **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
 
 <!-- RECENT:END -->
 
@@ -363,6 +363,8 @@
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) : Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling. ![][gpl]
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) : Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
+- [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
+- [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
