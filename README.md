@@ -95,11 +95,11 @@
 
 ### [✨ Recently Added](RECENT.md)
 
+- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Synthetic Data & Benchmarks`](#-synthetic-data--benchmarks) — Pairs Blender scene and animation… _(Dec 13)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
 - **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
 - **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Models`](#-3d-models) — Library of 8,500+ free CC0 3D models in GLB format… _(Dec 8)_
-- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D Models`](#-3d-models) — Download furniture and decor models with real-world… _(Dec 3)_
 
 <!-- RECENT:END -->
 
@@ -405,6 +405,7 @@
     - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial) : ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
     - [Blender AI Arena](https://blenderai.org/) : Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
     - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) : Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
+    - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) : Pairs Blender scene and animation prompts with render previews and links to the original creators. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
@@ -504,7 +505,6 @@
 - Freemium, Commercial & Specialized Libraries:
     - [Textures.com](https://www.textures.com/) 💰 : Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
-    - [MaterialX Library](https://matlib.gpuopen.com/main/materials/all) : AMD launched a free MaterialX-based Material Library. It allows users to download the materials and encourages them to upload their own.
     - [IES Library](https://ieslibrary.com/browse) : Download free IES lighting files. IES files describe how light from a lamp is distributed in a room.
     - [Adobe Substance 3D Assets](https://substance3d.adobe.com/assets/) 💰 : Official PBR material library from Adobe Substance 3D, alongside free [Community Assets](https://substance3d.adobe.com/community-assets/).
     - [ScansLibrary](https://www.scanslibrary.com/library?credit=0) 💰 : Digital marketplace with thousands of Real-World scans.
