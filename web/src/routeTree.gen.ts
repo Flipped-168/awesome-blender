@@ -10,11 +10,19 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as StatsRouteImport } from './routes/stats'
 import { Route as ApiMcpRouteImport } from './routes/api/mcp'
+import { Route as ApiMcpStatsRouteImport } from './routes/api/mcp-stats'
+import { Route as ApiStatsCardDotsvgRouteImport } from './routes/api/stats-card[.]svg'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StatsRoute = StatsRouteImport.update({
+  id: '/stats',
+  path: '/stats',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiMcpRoute = ApiMcpRouteImport.update({
@@ -22,31 +30,60 @@ const ApiMcpRoute = ApiMcpRouteImport.update({
   path: '/api/mcp',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiMcpStatsRoute = ApiMcpStatsRouteImport.update({
+  id: '/api/mcp-stats',
+  path: '/api/mcp-stats',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiStatsCardDotsvgRoute = ApiStatsCardDotsvgRouteImport.update({
+  id: '/api/stats-card.svg',
+  path: '/api/stats-card.svg',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
+  '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
+  '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
+  '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/api/mcp'
+  fullPaths:
+    '/' | '/stats' | '/api/mcp' | '/api/mcp-stats' | '/api/stats-card.svg'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/api/mcp'
-  id: '__root__' | '/' | '/api/mcp'
+  to: '/' | '/stats' | '/api/mcp' | '/api/mcp-stats' | '/api/stats-card.svg'
+  id:
+    | '__root__'
+    | '/'
+    | '/stats'
+    | '/api/mcp'
+    | '/api/mcp-stats'
+    | '/api/stats-card.svg'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  StatsRoute: typeof StatsRoute
   ApiMcpRoute: typeof ApiMcpRoute
+  ApiMcpStatsRoute: typeof ApiMcpStatsRoute
+  ApiStatsCardDotsvgRoute: typeof ApiStatsCardDotsvgRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -58,6 +95,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/stats': {
+      id: '/stats'
+      path: '/stats'
+      fullPath: '/stats'
+      preLoaderRoute: typeof StatsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/mcp': {
       id: '/api/mcp'
       path: '/api/mcp'
@@ -65,12 +109,29 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiMcpRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/mcp-stats': {
+      id: '/api/mcp-stats'
+      path: '/api/mcp-stats'
+      fullPath: '/api/mcp-stats'
+      preLoaderRoute: typeof ApiMcpStatsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/stats-card.svg': {
+      id: '/api/stats-card.svg'
+      path: '/api/stats-card.svg'
+      fullPath: '/api/stats-card.svg'
+      preLoaderRoute: typeof ApiStatsCardDotsvgRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  StatsRoute: StatsRoute,
   ApiMcpRoute: ApiMcpRoute,
+  ApiMcpStatsRoute: ApiMcpStatsRoute,
+  ApiStatsCardDotsvgRoute: ApiStatsCardDotsvgRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
