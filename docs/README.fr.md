@@ -100,13 +100,13 @@
 
 ### [✨ Récemment ajoutés](RECENT.md)
 
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Serveur MCP et add-on gratuit : Claude, Cursor ou… _(21 déc)_
+- **[LivePBR](https://livepbr.com/)** [`Textures`](#-textures) — Bibliothèque procédurale gratuite CC0 de textures PBR et OpenPBR… _(21 déc)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Textures`](#-textures) — Des centaines de matériaux PBR gratuits et raccords en… _(21 déc)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap / Animation`](#%ef%b8%8f-mocap--animation) — Bibliothèque open-source d'animations de mains et de… _(17 déc)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Générateurs et constructeurs`](#-générateurs-et-constructeurs) — Générateur procédural open-source… _(14 déc)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Répertoire open-source de guides d'ingénierie… _(14 déc)_
 - **[foil](https://github.com/codepawl/foil)** [`Outils 3D`](#-outils-3d) — Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, biblioth… _(14 déc)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Données synthétiques et benchmarks`](#-données-synthétiques-et-benchmarks) — Associe des prompts de scènes… _(13 déc)_
-- **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Moteur de modélisation 3D B-rep headless léger en pur… _(9 déc)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Pile 3D open-source prête pour les agents, avec… _(9 déc)_
 
 <!-- RECENT:END -->
 
@@ -374,6 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Moteur de modélisation 3D B-rep headless léger en pur Rust, avec CLI et serveur MCP pour agents IA, conçu comme alternative ou compagnon indépendant à Blender headless. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Pile 3D open-source prête pour les agents, avec un serveur MCP unifié et `llms.txt` pour piloter six moteurs légers en Rust/WASM (CAO, réparation de maillages/UVs, rigging, path tracing, terrain, vectoriel 2D).
 - [Blueprint Bin](https://blueprintbin.com/) : Répertoire open-source de guides d'ingénierie moteur de jeu et rendu graphique liés au code source exact, accessible via MCP distant, CLI et web pour agents de code. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Serveur MCP et add-on gratuit : Claude, Cursor ou tout client MCP modélise, rigge, rend et exporte dans un Blender 3.6 à 5.3 actif via plus de 750 outils typés avec retour d'état.
 
 <p align="right"><sub><a href="#table">↑ Haut de page</a></sub></p>
 
@@ -512,6 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Plus de 1 000 matériaux PBR raccordables (seamless) faits main en 4K (certains jusqu'en 8K), dont des matériaux stylisés/peints à la main. Compte gratuit requis. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Textures gratuites créées pour les artistes 3D du monde entier, ainsi que des services de textures sur mesure.
     - [MatCaps](https://github.com/nidorx/matcaps) : Vaste bibliothèque de textures matcap au format PNG classées par couleur.
+    - [LivePBR](https://livepbr.com/) : Bibliothèque procédurale gratuite CC0 de textures PBR et OpenPBR 4K/16-bit (770+ matériaux) avec réglage WebGPU des paramètres .sbsar dans le navigateur, packs Vertex Blend et add-on gratuit pour Blender 4.2+. [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/) : Des centaines de matériaux PBR gratuits et raccords en 1K–4K (height 16 bits, normales OpenGL) générés avec le modèle open-weight de ComfyUI, avec visionneuse 3D navigateur, export Blender/glTF et Unreal, packs complets et API JSON. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - Bibliothèques freemium, commerciales et spécialisées :
     - [Textures.com](https://www.textures.com/) 💰 : Site proposant des photos numériques de toutes sortes de matériaux. Inscrivez-vous gratuitement et téléchargez 15 images gratuites chaque jour !
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Textures issues de scans de matériaux d'intérieur et d'extérieur gratuites jusqu'en 8K. Pour usage commercial.
